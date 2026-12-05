@@ -1,7 +1,7 @@
 # MicrogliaMorphology2
 
 #### *An updated version of the ImageJ macros for microglia morphology analysis*
-**Current versions:** TestImageSettingsPicker v13 (AllOptions), Program 2.4, ColorByCluster, CountMicroglia v3.
+**Current versions:** TestImageSettingsPicker v13 (AllOptions), Program 2.4, ColorByCluster, CountMicroglia v3.1
 
 **Created**: 21 January, 2026 **Last updated**: 3 Dec, 2026
 
